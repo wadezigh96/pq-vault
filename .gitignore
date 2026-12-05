@@ -1,0 +1,6 @@
+out/
+cache/
+__pycache__/
+*.pyc
+test/state-*.json
+test/state-*.json.tmp
