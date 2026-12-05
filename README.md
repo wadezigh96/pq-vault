@@ -21,3 +21,8 @@ Run: `python3 -m unittest discover -s tests` and `forge test`.
 
 Status: experimental lab work. Self-audited only — see AUDIT.md before
 even thinking about real funds.
+
+Related: this lab is the reference hash-based construction for the
+[QBC grant proposal](https://github.com/wadezigh96/QBC) (post-quantum
+vault and authorization layer for BNB New L1) — see `docs/PQVAULT.md`
+in that repository for the integration mapping.
